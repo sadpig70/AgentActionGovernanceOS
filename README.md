@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/AgentActionGovernanceOS_hero.png" alt="AgentActionGovernanceOS lifecycle governance fold for agent actions banner" width="100%">
+</p>
+
 # AgentActionGovernanceOS
 
 AgentActionGovernanceOS is a stdlib-only CLI that answers one question:
