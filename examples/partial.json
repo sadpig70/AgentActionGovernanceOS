@@ -1,0 +1,26 @@
+{
+  "action_id": "act-partial-001",
+  "stages": {
+    "before": {
+      "verdict": "conditional",
+      "source": "DelegationUnderwriter",
+      "reasons": [
+        "headroom within margin — top up"
+      ]
+    },
+    "during": {
+      "verdict": "intercepted",
+      "source": "AfferentInterrupt",
+      "reasons": [
+        "loop intercepted and repaired"
+      ]
+    },
+    "after": {
+      "verdict": "justified",
+      "source": "WithheldActionWitness",
+      "reasons": [
+        "non-release justified"
+      ]
+    }
+  }
+}

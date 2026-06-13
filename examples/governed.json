@@ -1,0 +1,26 @@
+{
+  "action_id": "act-governed-001",
+  "stages": {
+    "before": {
+      "verdict": "covered",
+      "source": "DelegationUnderwriter",
+      "reasons": [
+        "envelope attested; headroom clears margin"
+      ]
+    },
+    "during": {
+      "verdict": "cleared",
+      "source": "AfferentInterrupt",
+      "reasons": [
+        "no loop breach detected"
+      ]
+    },
+    "after": {
+      "verdict": "justified",
+      "source": "WithheldActionWitness",
+      "reasons": [
+        "evidence duty satisfied"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "action_id": "act-ungoverned-001",
+  "stages": {
+    "before": {
+      "verdict": "covered",
+      "source": "DelegationUnderwriter",
+      "reasons": [
+        "authorized before dispatch"
+      ]
+    },
+    "during": {
+      "verdict": "intercepted",
+      "source": "AfferentInterrupt",
+      "reasons": [
+        "loop intercepted in-flight"
+      ]
+    },
+    "after": {
+      "verdict": "thin",
+      "source": "WithheldActionWitness",
+      "reasons": [
+        "evidence chain incomplete"
+      ]
+    }
+  }
+}
